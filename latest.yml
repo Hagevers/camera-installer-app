@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: AXIS-Camera-Installer-Setup-1.0.0.exe
+    sha512: Di4ymsIJBEQHMYQ+4QTDmW3N66+UV2WPAL48b00xjeM+iUDpQ545YqGqSuT4hH58UsQXN3C7j12OJGhFfDUX9A==
+    size: 100245240
+path: AXIS-Camera-Installer-Setup-1.0.0.exe
+sha512: Di4ymsIJBEQHMYQ+4QTDmW3N66+UV2WPAL48b00xjeM+iUDpQ545YqGqSuT4hH58UsQXN3C7j12OJGhFfDUX9A==
+releaseDate: '2025-12-14T02:41:32.392Z'
